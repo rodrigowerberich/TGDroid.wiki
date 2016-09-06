@@ -1,4 +1,4 @@
-O Datalogger será utilizado para armazenar as leituras dos sensores em um cartão de memória, no formato de arquivo .txt. O módulo utilizado para a leitura do cartão SD foi o exibido na imagem abaixo. ![Módulo cartão SD]
+O Datalogger será utilizado para armazenar as leituras dos sensores em um cartão de memória, no formato de arquivo .txt. O módulo utilizado para a leitura do cartão SD está exibido na imagem abaixo. ![Módulo cartão SD]
 (https://github.com/rodrigowerberich/TGDroid/blob/master/ModuloSD/ModuloSD.jpg)
 
  A alimentação do módulo pode ser feita utilizando o pino 3.3V ou o pino 5V e ele aceita cartões formatados em FAT16 ou FAT32, e utiliza a comunicação via interface SPI por meio dos pinos MOSI, SCK, MISO e CS, como exibido na imagem.
